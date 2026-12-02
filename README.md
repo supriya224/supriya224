@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:4338CA,100:06B6D4&height=240&section=header&text=SUPRIYA%20MAURYA&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=PRODUCT%20DESIGNER%20%E2%80%A2%20UX%2FUI%20DESIGNER%20%E2%80%A2%20CREATIVE%20TECHNOLOGIST&descAlignY=57&descSize=15" width="100%" alt="Supriya Maurya — Product Designer, UX/UI Designer and Creative Technologist" />
 
-<a href="https://my-portfolio-bl5u.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://portfolio-tytk.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/supriya-maurya-34a85b1a7/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://www.behance.net/supriyamaurya5"><img src="https://img.shields.io/badge/BEHANCE-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
 <a href="https://dribbble.com/Supriya_224"><img src="https://img.shields.io/badge/DRIBBBLE-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble"/></a>
@@ -23,9 +23,9 @@
 
 I'm a **Product Designer and UX/UI Designer with a development background**. I enjoy taking ideas from the messy first question to a clear, useful and well-crafted digital experience.
 
-My work sits at the intersection of **product thinking, user experience, visual design, technology and AI**. I can move between understanding a problem, mapping a user journey, creating a visual system, prototyping an interaction and collaborating on the code that brings it to life.
+My work sits at the intersection of **product thinking, user experience, visual design, technology and AI**. I move between understanding a problem, mapping a user journey, creating a visual system, prototyping an interaction and using development knowledge to help bring ideas to life.
 
-I'm not attached to one tool or one way of working. I use the right combination of **design skills, development knowledge and AI tools** to turn ideas into real outcomes.
+I'm not attached to one tool or one way of working. I combine **design skills, problem-solving, development knowledge and AI tools** to turn ideas into meaningful outcomes.
 
 > **I don't just make things look good. I explore what should exist, why it matters, and how to make it work.**
 
@@ -73,26 +73,39 @@ I'm not attached to one tool or one way of working. I use the right combination 
 - Image and visual generation
 - Video generation and short-form content clipping
 - Creative campaigns, ad concepts and storytelling
-- Using AI to speed up exploration—not replace creativity
+- Using AI to accelerate exploration—not replace creativity
 
 </td>
 </tr>
 </table>
 
-## Selected work & experiments ✦
+## Professional work — Advitiix Technovate
 
-A few areas where I bring design, product thinking and technology together.
+In my current role as a **UX/UI & Product Designer**, I work on complex, technology-driven products and operational interfaces. My design work includes turning technical workflows, monitoring requirements and system information into interfaces that are easier to understand and use.
+
+### Selected product domains & projects
+
+| Project / Product area | Design focus |
+|---|---|
+| 🔥 **AI-Powered Fire Detection & Monitoring** | Dashboard experiences for monitoring fire-related events, visualising system information and supporting operational awareness. |
+| 🧲 **Metal Detection System — PM Tech** | UX/UI for industrial metal-detection workflows, system status and monitoring interfaces. |
+| ⚙️ **Welding Systems — Mother India & Volvo** | Interfaces for welding-related systems, operational workflows and monitoring requirements. |
+| 📊 **Real-Time Monitoring Dashboards** | Data-rich dashboard layouts, status visibility, information hierarchy and real-time operational views. |
+| 🧩 **Industrial Workflow & Design System Experiences** | Reusable visual patterns, consistent components and structured workflows across complex product interfaces. |
+
+**My contribution:** UX/UI design, product thinking, workflow understanding, dashboard design, information hierarchy, visual systems and interface consistency. The exact scope varies by project.
+
+## Selected independent projects & experiments ✦
 
 | Project | What I worked on |
 |---|---|
 | 🚗 **LATE Rides — Ride + Carpool** | Freelance end-to-end mobile product design, brand identity and 78+ screens. [View on Google Play](https://play.google.com/store/apps/details?id=com.late.rides) |
-| 📊 **AI-powered dashboards** | Designing data-rich interfaces and monitoring experiences for complex operational workflows. |
 | 🎓 **Eduhire** | AI-powered e-learning experience, chatbot interactions and information architecture. |
-| 🔊 **Audire** | AI text-to-speech mobile experience and interaction design. |
+| 🔊 **Audire** | AI text-to-speech product concept and mobile interaction design. |
 | 💎 **Lumera** | Jewelry shopping experience, visual direction and e-commerce UX. |
-| 💡 **AI creative experiments** | Exploring AI-assisted design, content, video, automation and rapid prototyping. |
+| 💡 **AI Creative Experiments** | Exploring AI-assisted design, content, video, automation, ad concepts and rapid prototyping. |
 
-More details, process and visuals: **[Explore my portfolio →](https://my-portfolio-bl5u.vercel.app/)**
+More details, process and visuals: **[Explore my portfolio →](https://portfolio-tytk.vercel.app/)**
 
 ## My toolkit 🧰
 
@@ -100,7 +113,7 @@ More details, process and visuals: **[Explore my portfolio →](https://my-portf
 
 **Design & Creative**
 
-<img src="https://skillicons.dev/icons?i=figma,ai,ps,ae,pr,notion" alt="Design and creative tools"/>
+<img src="https://skillicons.dev/icons?i=figma,illustrator,photoshop,notion" alt="Design and creative tools"/>
 
 **Development**
 
@@ -166,7 +179,7 @@ Have a problem to solve, an idea to explore or something ambitious to build? Let
 
 <div align="center">
 
-<a href="https://my-portfolio-bl5u.vercel.app/"><img src="https://img.shields.io/badge/Explore%20My%20Work-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my work"/></a>
+<a href="https://portfolio-tytk.vercel.app/"><img src="https://img.shields.io/badge/Explore%20My%20Work-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my work"/></a>
 <a href="https://www.linkedin.com/in/supriya-maurya-34a85b1a7/"><img src="https://img.shields.io/badge/Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's connect"/></a>
 
 <br/><br/>
