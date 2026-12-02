@@ -1,207 +1,176 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:4F46E5,100:06B6D4&height=220&section=header&text=Supriya%20Maurya&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=UX%2FUI%20Designer%20%20%7C%20Product%20Designer%20%20%7C%20Frontend%20Developer&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:4338CA,100:06B6D4&height=240&section=header&text=SUPRIYA%20MAURYA&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=PRODUCT%20DESIGNER%20%E2%80%A2%20UX%2FUI%20DESIGNER%20%E2%80%A2%20CREATIVE%20TECHNOLOGIST&descAlignY=57&descSize=15" width="100%" alt="Supriya Maurya — Product Designer, UX/UI Designer and Creative Technologist" />
 
-<a href="https://my-portfolio-bl5u.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/supriya-maurya-34a85b1a7/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://www.behance.net/supriyamaurya5">
-<img src="https://img.shields.io/badge/BEHANCE-1769FF?style=for-the-badge&logo=behance&logoColor=white" />
-</a>
-<a href="https://dribbble.com/Supriya_224">
-<img src="https://img.shields.io/badge/DRIBBBLE-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" />
-</a>
+<a href="https://my-portfolio-bl5u.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/supriya-maurya-34a85b1a7/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.behance.net/supriyamaurya5"><img src="https://img.shields.io/badge/BEHANCE-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
+<a href="https://dribbble.com/Supriya_224"><img src="https://img.shields.io/badge/DRIBBBLE-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble"/></a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=25&pause=900&color=4F46E5&center=true&vCenter=true&width=800&lines=I+turn+complex+problems+into+simple+products.;Design+%2B+Code+%3D+Better+Product+Thinking.;Building+AI%2C+SaaS+%26+consumer+experiences." />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=23&pause=1100&color=7C83FF&center=true&vCenter=true&width=850&lines=I+turn+complex+problems+into+thoughtful+experiences.;I+think+like+a+designer+and+build+like+a+developer.;From+product+strategy+to+pixels%2C+code+and+AI.;Curiosity+is+my+toolkit.+Creativity+is+my+superpower." alt="Animated introduction"/>
+
+<br/>
+
+**Designing with empathy. Solving with logic. Building with creativity.**
 
 </div>
 
 ---
 
-## 👋 About Me
+## Hey, I'm Supriya 👋
 
-I'm **Supriya**, a **UX/UI & Product Designer with a frontend development background**, based in Bengaluru.
+I'm a **Product Designer and UX/UI Designer with a development background**. I enjoy taking ideas from the messy first question to a clear, useful and well-crafted digital experience.
 
-I enjoy working at the intersection of **design, technology, and product thinking** — understanding a problem, shaping the experience, designing the interface, and knowing enough code to make the idea real.
+My work sits at the intersection of **product thinking, user experience, visual design, technology and AI**. I can move between understanding a problem, mapping a user journey, creating a visual system, prototyping an interaction and collaborating on the code that brings it to life.
 
-My focus is on creating **simple, useful, scalable digital products** rather than designing screens in isolation.
+I'm not attached to one tool or one way of working. I use the right combination of **design skills, development knowledge and AI tools** to turn ideas into real outcomes.
 
-### What I enjoy
+> **I don't just make things look good. I explore what should exist, why it matters, and how to make it work.**
 
-- 🧠 Product thinking & problem solving
-- 🎨 UX/UI & visual design
-- 🤖 AI product experiences
-- 📊 SaaS & data-heavy interfaces
-- 📱 Mobile & responsive experiences
-- 🧩 Design systems & reusable components
-- 💻 Frontend implementation
-
----
-
-## ✦ Selected Projects
+## What I bring to the table
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🚗 Ride + Carpool
-
-A combined **ride booking and carpooling experience** designed around discovery, scheduling, booking, and smooth trip management.
-
-**Focus:** UX flows · Mobile UI · Product thinking
-
-</td>
-<td width="50%">
-
-### 🎓 Eduhire
-
-An **AI-powered e-learning experience** with an AI chatbot and 40+ screens designed to make learning and support more accessible.
-
-**Focus:** AI UX · Information architecture · Responsive UI
+### 🧠 Product thinking & problem solving
+- Breaking complex problems into clear opportunities
+- Understanding user needs and product goals
+- User journeys, flows and information architecture
+- Experience mapping and interaction logic
+- Practical, scalable design decisions
 
 </td>
-</tr>
+<td width="50%" valign="top">
 
-<tr>
-<td width="50%">
-
-### 🔊 Audire
-
-An **AI text-to-speech product concept** focused on turning written content into natural voice experiences.
-
-**Focus:** AI interaction · Accessibility · Mobile UX
-
-</td>
-<td width="50%">
-
-### 💎 Lumera
-
-A modern **jewelry shopping experience** designed around visual discovery, product exploration, and premium brand presentation.
-
-**Focus:** E-commerce UX · Visual design · Responsive UI
+### 🎨 UX/UI & visual design
+- End-to-end product and mobile app design
+- Wireframes, prototypes and high-fidelity UI
+- Design systems and reusable components
+- Branding, logo design and visual identity
+- Responsive interfaces and visual storytelling
 
 </td>
 </tr>
-
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ✈️ Trevia
-
-A **travel experience concept** designed to simplify destination discovery, trip planning, and travel exploration.
-
-**Focus:** Travel UX · Content hierarchy · Interaction design
+### 💻 Development & implementation
+- HTML, CSS, JavaScript and TypeScript
+- React, Next.js and Tailwind CSS
+- Responsive frontend development
+- Component-driven thinking
+- Understanding design feasibility and handoff
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🧩 AI Product Experiments
-
-Exploring how **AI can improve everyday product experiences** through assistants, intelligent workflows, automation, and generative interfaces.
-
-**Focus:** AI UX · Product strategy · Rapid prototyping
+### 🤖 AI-powered creative production
+- Prompt design and AI-assisted workflows
+- AI-powered concepts and rapid prototyping
+- Image and visual generation
+- Video generation and short-form content clipping
+- Creative campaigns, ad concepts and storytelling
+- Using AI to speed up exploration—not replace creativity
 
 </td>
 </tr>
 </table>
 
----
+## Selected work & experiments ✦
 
-## 🛠 Design + Development
+A few areas where I bring design, product thinking and technology together.
 
-<div align="center">
-
-### Design
-
-<img src="https://skillicons.dev/icons?i=figma,illustrator,photoshop,notion" />
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
-
-### Exploring
-
-<img src="https://skillicons.dev/icons?i=git,github,mongodb,aws" />
-
-</div>
-
----
-
-## 🎯 My Design Approach
-
-```
-Understand
-    ↓
-Research & Define
-    ↓
-Explore Ideas
-    ↓
-Wireframe
-    ↓
-Prototype
-    ↓
-Test & Refine
-    ↓
-Design System
-    ↓
-Build & Iterate
-```
-
-I care about **why something should exist**, not only how it should look.
-
----
-
-## ⚡ Design Principles
-
-| Principle | How I approach it |
+| Project | What I worked on |
 |---|---|
-| 🎯 Clarity | Make complex information easy to understand |
-| 👤 User-first | Design around real user needs and behaviours |
-| 🧩 Consistency | Build reusable patterns and design systems |
-| ♿ Accessibility | Make experiences usable by more people |
-| 📐 Scalability | Design systems that can grow with the product |
-| 💻 Feasibility | Consider implementation while designing |
+| 🚗 **LATE Rides — Ride + Carpool** | Freelance end-to-end mobile product design, brand identity and 78+ screens. [View on Google Play](https://play.google.com/store/apps/details?id=com.late.rides) |
+| 📊 **AI-powered dashboards** | Designing data-rich interfaces and monitoring experiences for complex operational workflows. |
+| 🎓 **Eduhire** | AI-powered e-learning experience, chatbot interactions and information architecture. |
+| 🔊 **Audire** | AI text-to-speech mobile experience and interaction design. |
+| 💎 **Lumera** | Jewelry shopping experience, visual direction and e-commerce UX. |
+| 💡 **AI creative experiments** | Exploring AI-assisted design, content, video, automation and rapid prototyping. |
 
----
+More details, process and visuals: **[Explore my portfolio →](https://my-portfolio-bl5u.vercel.app/)**
 
-## 📈 GitHub Activity
+## My toolkit 🧰
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=supriya224&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=supriya224&layout=compact&hide_border=true&theme=transparent" height="165"/>
+**Design & Creative**
+
+<img src="https://skillicons.dev/icons?i=figma,ai,ps,ae,pr,notion" alt="Design and creative tools"/>
+
+**Development**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs" alt="Development skills"/>
+
+**Workflow & Technology**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,mongodb,aws" alt="Workflow and technology tools"/>
+
+</div>
+
+**AI workflow:** I experiment with generative AI tools for ideation, prompt-driven creation, visual exploration, video concepts, editing and productivity. My focus is on directing the tools with clear intent and refining the output with my own creative judgement.
+
+## How I approach a problem
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/01-UNDERSTAND-20243A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02-DEFINE-20243A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03-EXPLORE-20243A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/04-DESIGN-20243A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/05-PROTOTYPE-20243A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/06-BUILD-20243A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/07-REFINE-20243A?style=for-the-badge"/>
+
+</div>
+
+I start with the **why**, not the screen. I look for the real problem, explore possible solutions, make ideas tangible, and refine the experience based on feedback and constraints. Development knowledge helps me think about feasibility; AI helps me explore faster; design judgement keeps the result purposeful.
+
+## A few principles I believe in
+
+- **Curiosity over assumptions** — ask better questions before jumping to solutions.
+- **Clarity over complexity** — make the important things easy to understand.
+- **Purpose over decoration** — every design decision should have a reason.
+- **Systems over one-off screens** — create patterns that can grow.
+- **Human creativity with AI** — use tools thoughtfully; keep judgement and originality human.
+- **Ideas should become real** — prototype, test, build and keep improving.
+
+## A little GitHub activity 📈
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=supriya224&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&cache_seconds=86400" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=supriya224&layout=compact&hide_border=true&theme=transparent&cache_seconds=86400" alt="Most used languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=supriya224&theme=transparent&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=supriya224&theme=transparent&hide_border=true" alt="GitHub contribution streak"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=supriya224&theme=algolia&no-frame=true&no-bg=true&margin-w=8" alt="GitHub profile trophies"/>
 
 </div>
 
 ---
 
-## 🌐 Find Me
+## Let's create something meaningful ✨
+
+I'm interested in opportunities and collaborations where **design, product thinking, development and creative technology** come together.
+
+Have a problem to solve, an idea to explore or something ambitious to build? Let's connect.
 
 <div align="center">
 
-<a href="https://my-portfolio-bl5u.vercel.app/"><b>Portfolio</b></a>
-&nbsp; · &nbsp;
-<a href="https://www.behance.net/supriyamaurya5"><b>Behance</b></a>
-&nbsp; · &nbsp;
-<a href="https://dribbble.com/Supriya_224"><b>Dribbble</b></a>
-&nbsp; · &nbsp;
-<a href="https://www.linkedin.com/in/supriya-maurya-34a85b1a7/"><b>LinkedIn</b></a>
+<a href="https://my-portfolio-bl5u.vercel.app/"><img src="https://img.shields.io/badge/Explore%20My%20Work-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my work"/></a>
+<a href="https://www.linkedin.com/in/supriya-maurya-34a85b1a7/"><img src="https://img.shields.io/badge/Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's connect"/></a>
 
-</div>
+<br/><br/>
 
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4F46E5,100:111827&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4338CA,100:0B1020&height=130&section=footer" width="100%" alt="Footer banner"/>
 
 </div>
